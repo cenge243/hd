@@ -1,0 +1,10 @@
+{
+    "ota":"",
+    "mqtt_broker":"",
+    "mqtt_port":"",
+    "mqtt_username":"",
+    "mqtt_password":"",
+    "mqtt_topic":"",
+    "wifi_ssid":"",
+    "wifi_password":""
+}

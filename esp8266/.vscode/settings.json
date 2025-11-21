@@ -1,0 +1,13 @@
+{
+    "files.associations": {
+        "array": "cpp",
+        "executor": "cpp",
+        "memory": "cpp",
+        "future": "cpp",
+        "ranges": "cpp",
+        "functional": "cpp",
+        "tuple": "cpp",
+        "utility": "cpp",
+        "variant": "cpp"
+    }
+}
